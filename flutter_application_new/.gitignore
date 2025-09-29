@@ -1,0 +1,122 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins
+.ide/
+.vscode/
+*.iml
+
+# Flutter specific
+/.dart_tool/
+/.build/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+**/android/app/*.keystore
+**/android/.gradle/
+**/android/captures/
+
+# iOS
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Pods/
+**/ios/Runner.xcworkspace/
+**/ios/Flutter/Generated.xcconfig
+**/ios/ServiceDefinitions.json
+
+# Misc
+*.log
+*.lock
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# GIT UPLOAD INSTRUCTIONS (appended)
+# 1. Buat repo baru di GitHub dan salin URL repo, misalnya:
+#    https://github.com/<USERNAME>/<REPO>.git
+# 2. Di terminal (PowerShell / Git Bash) jalankan:
+#    cd "d:\coding coba2\flutter_application_ERC\flutter_application_ERC\flutter_application_new"
+#    git init
+#    git add .
+#    git commit -m "Initial commit"
+#    git branch -M main
+#    git remote add origin https://github.com/<USERNAME>/<REPO>.git
+#    git push -u origin main
+# 3. Jika diminta autentikasi, gunakan credential GitHub Anda (token personal jika diperlukan).
+# 4. Untuk perubahan selanjutnya:
+#    git add .
+#    git commit -m "deskripsi"
+#    git push
+#
+# Catatan: ganti <USERNAME> dan <REPO> dengan nama akun dan nama repo Anda.
+
+{ 
+# GIT UPLOAD TROUBLESHOOTING (appended)
+# Quick checklist & commands:
+# 1) Pastikan berada di folder proyek:
+#    cd "d:\coding coba2\flutter_application_ERC\flutter_application_ERC\flutter_application_new"
+# 2) Periksa apakah folder sudah menjadi repo git:
+#    git rev-parse --is-inside-work-tree   <-- true artinya sudah repo
+#    git status
+# 3) Jika belum: inisialisasi, tambah, commit:
+#    git init
+#    git add .
+#    git commit -m "Initial commit"
+# 4) Tambah remote (ganti <USERNAME>/<REPO>):
+#    git remote add origin https://github.com/<USERNAME>/<REPO>.git
+# 5) Pastikan cabang utama dan push:
+#    git branch -M main
+#    git push -u origin main
+# 6) Jika diminta autentikasi:
+#    - Gunakan 'gh auth login' (GitHub CLI) atau
+#    - Buat Personal Access Token (PAT) dan gunakan ketika diminta password,
+#      atau gunakan SSH key (setup di GitHub).
+# 7) Jika error "failed to push some refs": tarik perubahan lalu coba lagi:
+#    git pull --rebase origin main
+#    git push
+# 8) Jika error berkaitan dengan file besar (>100 MB):
+#    - Hapus file besar dari commit atau gunakan Git LFS:
+#      git lfs install
+#      git lfs track "<pattern>"
+#      git add .gitattributes
+#      git add <file> && git commit -m "track large file"
+#      git push
+# 9) Perintah diagnostik cepat:
+#    git remote -v
+#    git log -1
+#    git status --porcelain
+# 10) Jika masih gagal, salin pesan error lengkap dan kirimkan agar difokuskan penyelesaiannya.
+}
